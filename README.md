@@ -1,6 +1,8 @@
 # BuySense
 ## Predicting Online Purchases from Browsing Behavior
 
+[GitHub repository](https://github.com/attacherpeter/BuySense) · [Live model checks](results/PowerBI_checks.csv)
+
 An e-commerce classification project. The unit of analysis is a visit. Of 12,330 visits, 1,908 ended with a purchase (15.47%). Returning visitors generated most purchases, while new visitors had a higher conversion rate. The business question is which audiences and browsing patterns warrant a controlled test.
 
 [Read the report](docs/BuySense.pdf) · [Explore the data](notebooks/01_Explore.ipynb) · [Compare classifiers](notebooks/02_Predict.ipynb) · [Open the Power BI file](dashboard/BuySense.pbix)
@@ -20,7 +22,7 @@ python -m jupyterlab
 1. Run all cells in 01_Explore. It audits the original file, creates data/sessions.csv and writes the segment comparisons and figures to results/.
 2. Run all cells in 02_Predict. It uses seed 42, keeps duplicate predictor profiles together, fits encoders on training data and selects the model and threshold using validation F1. The complete held-out comparison is in [metrics.csv](results/metrics.csv).
 3. Open dashboard/BuySense.pbix in Power BI Desktop. Select New under Visitor and check for 1,694 visits, 422 purchases and 24.91% conversion. Clear the filter to restore 12,330 visits. The text marked Full sample stays fixed. The embedded import contains six fields and four DAX measures. To rebuild the file after running the notebooks, install dashboard/requirements.txt and run `python dashboard/build_report.py` from this directory. This replaces the PBIX.
-4. The PNG is an independent rendering from the embedded data. Desktop rendering, slicer interaction and a native snapshot still need verification. Capture the unfiltered report after checking it in Desktop.
+4. The PNG is an independent rendering from the embedded data. Power BI Desktop opened the report. All four measures from its live DAX engine matched the session data across [26 groups](results/PowerBI_checks.csv), including every single and combined visitor and day filter. A visual check of slicer clicks and a native snapshot are still pending.
 
 ## Results and limitations
 
