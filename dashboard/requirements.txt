@@ -1,0 +1,3 @@
+-r ../requirements.txt
+pbix-mcp==0.9.154
+pbixray==0.15.6
