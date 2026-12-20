@@ -1,0 +1,75 @@
+<!doctype html><html lang="ar" dir="rtl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>BuySense</title><style>pre { line-height: 125%; }
+td.linenos .normal { color: #666666; background-color: transparent; padding-left: 5px; padding-right: 5px; }
+span.linenos { color: #666666; background-color: transparent; padding-left: 5px; padding-right: 5px; }
+td.linenos .special { color: #000000; background-color: #ffffc0; padding-left: 5px; padding-right: 5px; }
+span.linenos.special { color: #000000; background-color: #ffffc0; padding-left: 5px; padding-right: 5px; }
+.highlight .hll { background-color: #ffffcc }
+.highlight { background: #f0f0f0; }
+.highlight .c { color: #60A0B0; font-style: italic } /* Comment */
+.highlight .err { border: 1px solid #F00 } /* Error */
+.highlight .k { color: #007020; font-weight: bold } /* Keyword */
+.highlight .o { color: #666 } /* Operator */
+.highlight .ch { color: #60A0B0; font-style: italic } /* Comment.Hashbang */
+.highlight .cm { color: #60A0B0; font-style: italic } /* Comment.Multiline */
+.highlight .cp { color: #007020 } /* Comment.Preproc */
+.highlight .cpf { color: #60A0B0; font-style: italic } /* Comment.PreprocFile */
+.highlight .c1 { color: #60A0B0; font-style: italic } /* Comment.Single */
+.highlight .cs { color: #60A0B0; background-color: #FFF0F0 } /* Comment.Special */
+.highlight .gd { color: #A00000 } /* Generic.Deleted */
+.highlight .ge { font-style: italic } /* Generic.Emph */
+.highlight .ges { font-weight: bold; font-style: italic } /* Generic.EmphStrong */
+.highlight .gr { color: #F00 } /* Generic.Error */
+.highlight .gh { color: #000080; font-weight: bold } /* Generic.Heading */
+.highlight .gi { color: #00A000 } /* Generic.Inserted */
+.highlight .go { color: #888 } /* Generic.Output */
+.highlight .gp { color: #C65D09; font-weight: bold } /* Generic.Prompt */
+.highlight .gs { font-weight: bold } /* Generic.Strong */
+.highlight .gu { color: #800080; font-weight: bold } /* Generic.Subheading */
+.highlight .gt { color: #04D } /* Generic.Traceback */
+.highlight .kc { color: #007020; font-weight: bold } /* Keyword.Constant */
+.highlight .kd { color: #007020; font-weight: bold } /* Keyword.Declaration */
+.highlight .kn { color: #007020; font-weight: bold } /* Keyword.Namespace */
+.highlight .kp { color: #007020 } /* Keyword.Pseudo */
+.highlight .kr { color: #007020; font-weight: bold } /* Keyword.Reserved */
+.highlight .kt { color: #902000 } /* Keyword.Type */
+.highlight .m { color: #40A070 } /* Literal.Number */
+.highlight .s { color: #4070A0 } /* Literal.String */
+.highlight .na { color: #4070A0 } /* Name.Attribute */
+.highlight .nb { color: #007020 } /* Name.Builtin */
+.highlight .nc { color: #0E84B5; font-weight: bold } /* Name.Class */
+.highlight .no { color: #60ADD5 } /* Name.Constant */
+.highlight .nd { color: #555; font-weight: bold } /* Name.Decorator */
+.highlight .ni { color: #D55537; font-weight: bold } /* Name.Entity */
+.highlight .ne { color: #007020 } /* Name.Exception */
+.highlight .nf { color: #06287E } /* Name.Function */
+.highlight .nl { color: #002070; font-weight: bold } /* Name.Label */
+.highlight .nn { color: #0E84B5; font-weight: bold } /* Name.Namespace */
+.highlight .nt { color: #062873; font-weight: bold } /* Name.Tag */
+.highlight .nv { color: #BB60D5 } /* Name.Variable */
+.highlight .ow { color: #007020; font-weight: bold } /* Operator.Word */
+.highlight .w { color: #BBB } /* Text.Whitespace */
+.highlight .mb { color: #40A070 } /* Literal.Number.Bin */
+.highlight .mf { color: #40A070 } /* Literal.Number.Float */
+.highlight .mh { color: #40A070 } /* Literal.Number.Hex */
+.highlight .mi { color: #40A070 } /* Literal.Number.Integer */
+.highlight .mo { color: #40A070 } /* Literal.Number.Oct */
+.highlight .sa { color: #4070A0 } /* Literal.String.Affix */
+.highlight .sb { color: #4070A0 } /* Literal.String.Backtick */
+.highlight .sc { color: #4070A0 } /* Literal.String.Char */
+.highlight .dl { color: #4070A0 } /* Literal.String.Delimiter */
+.highlight .sd { color: #4070A0; font-style: italic } /* Literal.String.Doc */
+.highlight .s2 { color: #4070A0 } /* Literal.String.Double */
+.highlight .se { color: #4070A0; font-weight: bold } /* Literal.String.Escape */
+.highlight .sh { color: #4070A0 } /* Literal.String.Heredoc */
+.highlight .si { color: #70A0D0; font-style: italic } /* Literal.String.Interpol */
+.highlight .sx { color: #C65D09 } /* Literal.String.Other */
+.highlight .sr { color: #235388 } /* Literal.String.Regex */
+.highlight .s1 { color: #4070A0 } /* Literal.String.Single */
+.highlight .ss { color: #517918 } /* Literal.String.Symbol */
+.highlight .bp { color: #007020 } /* Name.Builtin.Pseudo */
+.highlight .fm { color: #06287E } /* Name.Function.Magic */
+.highlight .vc { color: #BB60D5 } /* Name.Variable.Class */
+.highlight .vg { color: #BB60D5 } /* Name.Variable.Global */
+.highlight .vi { color: #BB60D5 } /* Name.Variable.Instance */
+.highlight .vm { color: #BB60D5 } /* Name.Variable.Magic */
+.highlight .il { color: #40A070 } /* Literal.Number.Integer.Long */body{background:#f2f6fa;margin:0;color:#142f48;font:18px/1.7 "Segoe UI",Arial}main{max-width:1050px;margin:auto;padding:3%}header{background:#12324c;color:white;padding:12px 4%;font-weight:bold}a{color:#006961;text-decoration:underline;text-underline-offset:4px}a:hover{color:#1278bb}header a{color:white}h1{font-size:1.7em}h2{font-size:1.2em;color:#006961}article{padding:14px 22px;background:white;border-right:5px solid #087e78;margin:18px 0}pre{direction:ltr;text-align:left;overflow:auto;font:15px/1.6 Consolas,monospace;padding:12px}img{width:100%}p{margin:8px 0}nav{display:flex;flex-wrap:wrap;gap:22px}small{color:#42657b}section{direction:ltr;text-align:left}details{margin:12px 0}summary{cursor:pointer;font-weight:600;color:#006961}</style><header>BuySense &nbsp; / &nbsp; ترتيب المناقشة</header><main><h1>عرض الفريق في عشر دقايق</h1><p>اضغط على اسم المتحدث لفتح الجزء الخاص به. ملفات الشرح للمراجعة، والبيانات والرسومات للعرض. فكّ الضغط عن المجلد بالكامل قبل فتحه.</p><article><small>الجزء 1 من 6 &nbsp; • &nbsp; دقيقة</small><h2><a href="01 - بيتر عماد وليم/Show.html">بيتر عماد وليم</a> &nbsp; — &nbsp; تعريف المشكلة وقرار البيزنس</h2><p>افتح صفحة 1 من BuySense.pdf. عرّف الزيارة والهدف ومعدل التحويل، واشرح ليه الاختيار تصنيف ثنائي.</p></article><article><small>الجزء 2 من 6 &nbsp; • &nbsp; دقيقة ونصف</small><h2><a href="02 - محمد ياسر محمد احمد/Show.html">محمد ياسر محمد احمد</a> &nbsp; — &nbsp; فحص البيانات وتنظيفها</h2><p>اعرض أول خليتين من التحليل. وضّح فحص القيم الناقصة وسبب الاحتفاظ بالتكرارات، ثم قارن الملف الخام بالملف المجهّز.</p></article><article><small>الجزء 3 من 6 &nbsp; • &nbsp; دقيقتان</small><h2><a href="03 - عمرو خالد قرني إمام/Show.html">عمرو خالد قرني إمام</a> &nbsp; — &nbsp; التحليل الاستكشافي والرسوم</h2><p>اعرض الرسومات الثلاثة. قارن مايو بنوفمبر، والجدد بالراجعين، ثم فسّر علاقة الوقت والصفحات بالشراء.</p></article><article><small>الجزء 4 من 6 &nbsp; • &nbsp; دقيقتان</small><h2><a href="04 - عبدالرحمن يوسف صلاح/Show.html">عبدالرحمن يوسف صلاح</a> &nbsp; — &nbsp; الداشبورد ومقاييس باور بي آي</h2><p>افتح BuySense.pbix من الفولدر في Power BI Desktop. اختار New وبعدها Weekend ثم امسح الفلترين. الصورة بديل ثابت لو احتجتها.</p></article><article><small>الجزء 5 من 6 &nbsp; • &nbsp; دقيقتان</small><h2><a href="05 - خالد ابراهيم محمد/Show.html">خالد ابراهيم محمد</a> &nbsp; — &nbsp; تجهيز المدخلات وتدريب النماذج</h2><p>اعرض خلية تقسيم البيانات وخلية تدريب النماذج. فسّر اختيار المدخلات، فصل المجموعات وضبط العتبات على التحقق. اعرض خلية 7 واشرح تأثير خلط الشهر على درجة الشراء.</p></article><article><small>الجزء 6 من 6 &nbsp; • &nbsp; دقيقة ونصف</small><h2><a href="06 - احمد محمد قاسم عواد/Show.html">احمد محمد قاسم عواد</a> &nbsp; — &nbsp; تقييم النماذج والتوصيات</h2><p>افتح جدول التقييم ومنحنى الدقة والاستدعاء. وضّح ليه الغابة أفضل حسب F1، واختم بتجربة لتحسين صفحات المنتجات. اعرض المصفوفات في خلية 5 والتقرير في خلية 6 واشرح الفرق بين المتوسطين.</p></article></main></html>

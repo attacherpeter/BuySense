@@ -1,0 +1,27 @@
+Selection,Visits,Purchases,Conversion (%),Product pages per visit
+All visits,12330,1908,15.4745,31.7315
+Visitor=Returning,10551,1470,13.9323,34.0825
+Visitor=New,1694,422,24.9115,18.0549
+Visitor=Other,85,16,18.8235,12.4706
+DayType=Weekday,9462,1409,14.8911,31.3375
+DayType=Weekend,2868,499,17.3989,33.0314
+Visitor=Returning / DayType=Weekday,8169,1077,13.184,33.4821
+Visitor=New / DayType=Weekday,1215,317,26.0905,18.1004
+Visitor=Other / DayType=Weekday,78,15,19.2308,12.9231
+Visitor=Returning / DayType=Weekend,2382,393,16.4987,36.1415
+Visitor=New / DayType=Weekend,479,105,21.9207,17.9395
+Visitor=Other / DayType=Weekend,7,1,14.2857,7.4286
+Period=02 Feb,184,3,1.6304,11.1848
+Period=03 Mar,1907,192,10.0682,19.8086
+Period=05 May,3364,365,10.8502,26.4878
+Period=10 Oct,549,115,20.9472,33.5665
+Period=06 June,288,29,10.0694,36.066
+Period=07 Jul,432,66,15.2778,36.4074
+Period=08 Aug,433,76,17.552,38.2587
+Period=11 Nov,2998,760,25.3502,46.0387
+Period=09 Sep,448,86,19.1964,33.1049
+Period=12 Dec,1727,216,12.5072,27.9948
+Depth=0-5,2369,102,4.3056,2.7235
+Depth=6-20,4364,577,13.2218,12.1299
+Depth=21-50,3445,685,19.8839,32.2348
+Depth=51+,2152,544,25.2788,102.6083
