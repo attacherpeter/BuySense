@@ -7,7 +7,17 @@ An e-commerce classification project. The unit of analysis is a visit. Of 12,330
 
 [Read the report](docs/BuySense.pdf) · [Explore the data](notebooks/01_Explore.ipynb) · [Compare classifiers](notebooks/02_Predict.ipynb) · [Open the Power BI file](dashboard/BuySense.pbix)
 
-![Power BI Desktop export showing all visits](dashboard/Preview.png)
+## Power BI report
+
+[Open the six-person presentation](https://attacherpeter.github.io/BuySense/) · [Download the two-page Power BI file](https://github.com/attacherpeter/BuySense/raw/refs/heads/main/dashboard/BuySense.pbix)
+
+**Executive overview** compares purchase counts with purchase rates. Returning visitors accounted for 77% of purchases, while new visitors converted at 24.91%.
+
+![Executive overview](dashboard/Preview.png)
+
+**Customer behavior** compares conversion by product pages, time spent, visitor type and day. Purchase rates reached 25.49% above 30 minutes versus 3.98% at two minutes or less. These are full-session associations.
+
+![Customer behavior](dashboard/Behavior.png)
 
 ## Reproduce the analysis
 
@@ -21,8 +31,9 @@ python -m jupyterlab
 
 1. Run all cells in 01_Explore. It audits the original file, creates data/sessions.csv and writes the segment comparisons and figures to results/.
 2. Run all cells in 02_Predict. It uses seed 42, keeps duplicate predictor profiles together, fits encoders on training data and selects the model and threshold using validation F1. The complete held-out comparison is in [metrics.csv](results/metrics.csv).
-3. Open dashboard/BuySense.pbix in Power BI Desktop. Select New under Visitor and check for 1,694 visits, 422 purchases and 24.91% conversion. Clear the filter to restore 12,330 visits. The text marked Full sample stays fixed. The embedded import contains six fields and four DAX measures. To rebuild the file after running the notebooks, install dashboard/requirements.txt and run `python dashboard/build_report.py` from this directory. This replaces the PBIX.
-4. [View the full-resolution dashboard](dashboard/Preview.png). This PNG was rendered from the unfiltered PDF exported by Power BI Desktop. All four measures from its live DAX engine matched the session data across [26 groups](results/PowerBI_checks.csv), including every single and combined visitor and day filter.
+3. In Power BI Desktop, choose New for 1,694 visits, 422 purchases and 24.91% conversion. Add Weekend for 479 visits, 105 purchases, 21.92% conversion and 17.9 product pages per visit. Ctrl + click Clear all slicers to restore 12,330 visits. Ctrl + click Overview or Behavior to navigate, or use the page tabs. Selections are local to each page.
+4. The four DAX measures matched the source for [30 selections](results/PowerBI_checks.csv), including all visitor and day combinations, months, page groups and time bands. Both PNGs come from the unfiltered Power BI Desktop PDF export.
+5. To rebuild the embedded seven-field model on Windows, install dashboard/requirements.txt and run `python dashboard/build_report.py` after running the notebooks. Back up any manual edits first. This replaces the PBIX. The canvas uses Segoe UI and Segoe MDL2 Assets. Headings, decoration and full-sample observations are fixed artwork. Update the text and re-export both images if the data changes.
 
 ## Results and limitations
 
@@ -38,7 +49,7 @@ We shuffled each of 14 inputs five times on the held-out visits, keeping the for
 
 ## Discussion guides
 
-[Team guide in Arabic](docs/BuySense-Team.pdf) · [Khaled: model interpretation](docs/5-Khaled.pdf) · [Ahmed: evaluation](docs/6-Ahmed.pdf)
+[Team guide in Arabic](docs/BuySense-Team.pdf) · [Abdelrahman: Power BI](docs/4-Abdelrahman.pdf) · [Khaled: model interpretation](docs/5-Khaled.pdf) · [Ahmed: evaluation](docs/6-Ahmed.pdf)
 
 ## Suggested team review
 
@@ -55,4 +66,4 @@ We shuffled each of 14 inputs five times on the held-out visits, keeping the for
 
 Sakar, C. & Kastro, Y. (2018). [Online Shoppers Purchasing Intention Dataset](https://doi.org/10.24432/C5F88Q). UCI Machine Learning Repository. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Registered Kaggle listing](https://www.kaggle.com/datasets/henrysue/online-shoppers-intention).
 
-The raw CSV comes from UCI. The prepared version adds month order, day and visitor labels, page and duration groups, a purchase flag and a period label. The dashboard further labels the page groups for sorting.
+The raw CSV comes from UCI. The prepared version adds month order, day and visitor labels, page and duration groups, a purchase flag and a period label. The dashboard further labels the page and duration groups for sorting.
