@@ -1,0 +1,13 @@
+Model,Class,precision,recall,f1-score,support
+Logistic regression,No purchase,0.929917,0.591847,0.723329,2085
+Logistic regression,Purchase,0.252853,0.755906,0.378947,381
+Logistic regression,macro avg,0.591385,0.673876,0.551138,2466
+Logistic regression,weighted avg,0.825310,0.617194,0.670122,2466
+Decision tree,No purchase,0.903991,0.749640,0.819612,2085
+Decision tree,Purchase,0.291723,0.564304,0.384615,381
+Decision tree,macro avg,0.597857,0.656972,0.602114,2466
+Decision tree,weighted avg,0.809395,0.721006,0.752404,2466
+Random forest,No purchase,0.902793,0.806235,0.851786,2085
+Random forest,Purchase,0.331126,0.524934,0.406091,381
+Random forest,macro avg,0.616959,0.665585,0.628939,2466
+Random forest,weighted avg,0.814469,0.762774,0.782926,2466

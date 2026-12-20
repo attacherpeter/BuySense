@@ -28,6 +28,18 @@ python -m jupyterlab
 
 The random forest led on validation F1 and achieved 0.406 test F1 at a 0.22 threshold. It flagged 604 visits, including 200 actual purchases. Predicting no purchases gives 84.55% accuracy yet detects none. The model uses complete session summaries. For live scoring, collect events up to a predefined cutoff and validate chronologically. No order amounts, named channels, dates or customer IDs are available.
 
+## Model diagnostics
+
+[Presentation](docs/BuySense.pptx) · [Confusion matrices](results/confusion_matrices.png) · [Class reports for all three models](results/classification_reports.csv) · [Feature ranking](results/permutation_importance.csv) · [Importance chart](results/permutation_importance.png)
+
+The forest identified 200 of 381 purchases. Its purchase F1 was 0.406, compared with 0.852 for non-purchases. Macro F1 was 0.629 and weighted F1 was 0.783. Logistic regression missed only 93 purchases but flagged 851 visits incorrectly, compared with 404 for the forest.
+
+We shuffled each of 14 inputs five times on the held-out visits, keeping the forest cutoff at 0.22. Month produced the largest mean decrease in purchase F1 (0.0492). Visitor type (0.0335) and time on product pages (0.0329) were close. These results describe model reliance and cannot establish cause.
+
+## Discussion guides
+
+[Team guide in Arabic](docs/BuySense-Team.pdf) · [Khaled: model interpretation](docs/5-Khaled.pdf) · [Ahmed: evaluation](docs/6-Ahmed.pdf)
+
 ## Suggested team review
 
 | Part | Review focus | Evidence |
@@ -36,8 +48,8 @@ The random forest led on validation F1 and achieved 0.406 test F1 at a 0.22 thre
 | 2 | Raw fields, missing values and duplicate profiles | First notebook, quality checks |
 | 3 | Segment questions and visual findings | First notebook, charts and CSV tables |
 | 4 | Interactive KPIs and filter checks | Power BI report |
-| 5 | Data split, feature choices and model training | Second notebook, pipelines |
-| 6 | Error costs, metrics and recommendations | Second notebook, test results and report page 4 |
+| 5 | Data split, feature choices and model training and feature importance | Second notebook, pipelines and permutation analysis |
+| 6 | Error costs, metrics and recommendations | Second notebook, test results and report pages 4–6 |
 
 ## Source and reuse
 
